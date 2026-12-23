@@ -1,5 +1,5 @@
+An effective content blocker specifically designed for Deepin Browser.
 
-An effective content blocker designed specifically for Deepin Browser.
-It blocks ads, trackers, (cryptocurrency) miners, and much more, right out of the box.
-Designed for Deepin Browser on Deepin 25 and 27.
-Also available for Firefox and other Chromium-based browsers.
+It blocks ads, trackers, miners (cryptocurrencies), and much more, right from the box release.
+
+Designed for the Deepin browser on Deepin 25 and 27. (must be compatible with other Chromium-based browsers).
