@@ -17,7 +17,6 @@ Munita filters content before it renders. Four protection levels, a live log and
 - [Compatibility](#compatibility)
 - [Report a Bug](#report-a-bug)
 - [Contact](#contact)
-- [License](#license)
 
 ---
 
