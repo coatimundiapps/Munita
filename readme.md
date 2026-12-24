@@ -90,7 +90,7 @@ Filter lists adapt to the selected mode and remain available offline thanks to a
 2. Install the extension in your browser.
 3. Munita is active right after installation — no configuration required.
 
-[![Munita for Deepin Browser](assets/badge-munita-deepin-browser.png)](https://github.com/coatimundiapps/Munita/releases)
+[Munita for Deepin Browser](assets/deepinstore.png)
 
 ---
 
